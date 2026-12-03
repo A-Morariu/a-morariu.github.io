@@ -2,7 +2,7 @@
 title: "About"
 about:
   template: solana
-  image: pictures/personal_media/alin-about.jpg
+  image: pictures/personal_media/alin-headshot.jpg
   links:
     - icon: github
       text: Github
@@ -16,7 +16,9 @@ about:
 ---
 
 :::{#hero-heading}
-I'm a Senior Research Associate in [MARS](https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/) at Lancaster University, where I completed my PhD in Statistics. My interest is in Bayesian statistics and all the computational aspects that come along with that. This includes inference algorithms like MCMC, probabilistic programming, efficient implementations, and software for making this more accessible. In the past, I've worked as a data scientist and analyst in the finance industry as well as a researcher in a hospital.
+I'm a Senior Research Associate in [MARS](https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/) at Lancaster University, where I completed my PhD in Statistics. My interest is in Bayesian statistics and all the computational aspects that come along with that. This includes inference algorithms like MCMC, filtering algorithms, probabilistic programming, efficient implementations, and software for making this more accessible. 
+
+In the past, I've worked as a data scientist and analyst in the finance industry as well as a researcher in a hospital.
 
 ## Education
 
