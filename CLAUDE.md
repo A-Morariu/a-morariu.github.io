@@ -15,7 +15,7 @@ Personal website/blog (https://a-morariu.github.io) built with [Quarto](https://
 
 Publishing checklist: `scripts/new.sh` → write → set `draft: false` → `uv run quarto render` → commit sources plus `docs/` and `_freeze/`. Use `uv run quarto render` (not plain `quarto render`) so re-executed code cells use the project env.
 
-Python env is managed with `uv` (`pyproject.toml`, `uv.lock`, Python 3.12, constrained to `<3.13`): `uv sync`, then run Quarto with the `.venv` active so code cells use it (JAX, distrax, tensorflow-probability, gemlib, etc.). `numpy<2` and `jax<0.7` are pinned deliberately.
+Python env is managed with `uv` (`pyproject.toml`, `uv.lock`, Python 3.14, constrained to `<3.15`): `uv sync`, then run Quarto with the `.venv` active so code cells use it (JAX, distrax, gemlib, etc.). `gemlib` is pinned to 0.16.3, which brings in `tfp-nightly` (the `tensorflow_probability` module) and needs `jax>=0.12`, `numpy>=2.2`.
 
 ## Architecture
 
