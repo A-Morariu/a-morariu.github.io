@@ -1,0 +1,21 @@
+---
+# Template for a new blog post. Used by scripts/new.sh post "Title".
+# Folders starting with _ are ignored by Quarto, so this file is never rendered.
+#
+# Date format is MM-DD-YYYY (matches the rest of the site). Author, TOC and banner
+# come from posts/_metadata.yml, so you don't need to set them here.
+title: "TITLE"
+description: "One sentence shown under the title on the blog listing."
+date: DATE
+categories: [] # e.g. [probability, python, Bayesian]
+# image: preview.jpg   # optional banner/thumbnail, stored in this post's folder (keep under ~500 KB)
+draft: true            # set to false when ready to publish
+code-annotations: hover
+lightbox: auto
+---
+
+Introduction goes here.
+
+## Section
+
+Content goes here.

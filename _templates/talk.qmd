@@ -1,0 +1,27 @@
+---
+# Template for a new talk. Used by scripts/new.sh talk "Title".
+# Folders starting with _ are ignored by Quarto, so this file is never rendered.
+#
+# Copy the slides PDF into the talk's folder, then update the src/href below to its filename.
+title: "TITLE"
+description: "Short description shown on the talks listing."
+author: "Alin Morariu"
+date: DATE
+categories: [] # e.g. [python, PyData]
+# image: slide.png    # thumbnail shown on the talks listing
+format: html
+---
+
+## Abstract
+
+Your abstract.
+
+## Slides
+
+::: {.iframe-container}
+<iframe class="iframe-responsive" scrolling="no" src="SLIDES.pdf" style="width: 100%; height: 600px;"></iframe>
+:::
+
+<br>
+
+<a href="SLIDES.pdf" class="btn btn-outline-primary">Full Screen</a>

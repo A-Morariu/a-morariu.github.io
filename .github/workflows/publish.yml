@@ -1,0 +1,56 @@
+# Renders the site with Quarto and deploys it to GitHub Pages.
+#
+# Manual only for now: run it from the Actions tab ("Run workflow").
+# To publish from here instead of the committed docs/ folder:
+#   1. Repo Settings -> Pages -> Source: "GitHub Actions"
+#   2. Optionally uncomment the push trigger below.
+#
+# _freeze/ is committed, so posts with code are not re-executed unless their source changed.
+
+name: Publish site
+
+on:
+  workflow_dispatch:
+  # push:
+  #   branches: [master]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: uv sync --frozen
+
+      - name: Render site
+        run: uv run quarto render
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
