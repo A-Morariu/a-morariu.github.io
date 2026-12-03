@@ -1,14 +1,9 @@
 ---
 title: "Metropolis algorithm in JAX"
 description: "Someone asked me to code this for some reason"
-author:
-  - name: Alin Morariu
-    #orcid: 0000-0002-5300-3075
-    affiliation: Lancaster University
-    affiliation-url: https://www.lancaster.ac.uk/maths/
-date: 11-20-2025          # MM-DD-YYYY
+date: 11-21-2025          # MM-DD-YYYY
 categories: [probability, python, Bayesian] # self-defined categories
-image: DSCF0060.JPG     # to do 
+image: DSCF0060.JPG
 draft: false
 code-annotations: hover
 lightbox: auto

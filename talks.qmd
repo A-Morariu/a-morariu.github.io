@@ -4,8 +4,6 @@ listing:
   contents: talks
   sort: "date desc"
   type: default
-  exclude:
-    categories: template
   categories: true
   sort-ui: false
   filter-ui: false
@@ -15,5 +13,7 @@ title-block-banner: true
 ---
 
 # Talks
+
+Slides from talks I've given, newest first. Each talk has its own page with the abstract and the full slides.
 
 <br>

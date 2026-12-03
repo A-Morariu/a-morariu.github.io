@@ -15,14 +15,22 @@ about:
       text: Google Scholar 
       href: https://scholar.google.com/citations?hl=en&user=kwg0UwwAAAAJ
 toc: false
+listing:
+  - id: latest-posts
+    contents: posts
+    sort: "date desc"
+    max-items: 3
+    type: default
+    fields: [date, title, description]
+  - id: latest-talks
+    contents: talks
+    sort: "date desc"
+    max-items: 2
+    type: default
+    fields: [date, title, description]
 ---
 
 :::{#hero-heading}
-```{python}
-#| eval: false
-print(my_intro)
-```
-
 Hi, I’m Alin! Welcome to my website. I will be using this site as a way to display some of my work and interests. You can find some of my projects, talks, and the occasional blog post about stuff I’ve found cool and thought was worth sharing.
 
 # A bit about me
@@ -55,6 +63,26 @@ Bayesian methods provide robust estimation for complex models where analytical s
 ::: {.callout-note collapse="true" icon="false"}
 ### Parallel and high performance computing
 One of the best ways to increase the efficiency of fitting models is to take advantage of modern hardware like GPUs and HPC clusters. This can be done by implementing algorithms so they can be run in parallel across more than one device. 
+:::
+
+:::
+
+:::
+
+::: {.grid}
+
+::: {.g-col-12}
+
+## Latest
+
+### Blog posts
+
+:::{#latest-posts}
+:::
+
+### Talks
+
+:::{#latest-talks}
 :::
 
 :::

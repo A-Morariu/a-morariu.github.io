@@ -1,11 +1,6 @@
 ---
 title: "Conditional probabilities _are_ partial function applications"
 description: "I'm going to try to convince you that conditional probabilities are easy."
-author:
-  - name: Alin Morariu
-    #orcid: 0000-0002-5300-3075
-    affiliation: Lancaster University
-    affiliation-url: https://www.lancaster.ac.uk/maths/
 date: 09-30-2024          # MM-DD-YYYY
 categories: [probability, python] # self-defined categories
 image: AMP00068.jpg

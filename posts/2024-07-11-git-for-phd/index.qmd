@@ -1,11 +1,6 @@
 ---
 title: "Git for PhD"
 description: "Git is an invaluable tool that is used to manage code bases, why don't we use it for PhD? "
-author:
-  - name: Alin Morariu
-    #orcid: 0000-0002-5300-3075
-    affiliation: Lancaster University
-    affiliation-url: https://www.lancaster.ac.uk/maths/
 date: 07-11-2024          # MM-DD-YYYY
 categories: [software, dev, git] # self-defined categories
 # image: DSC_6355.jpg

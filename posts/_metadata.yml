@@ -7,7 +7,11 @@ freeze: auto
 title-block-banner: true
 
 # Author name of all blog posts
-author: 'Alin Morariu'
+author:
+  - name: Alin Morariu
+    url: https://a-morariu.github.io/
+    affiliation: Lancaster University
+    affiliation-url: https://www.lancaster.ac.uk/maths/
 
 # Table of content settings
 toc: true

@@ -1,11 +1,6 @@
 ---
 title: "Simulating an epidemic"
 description: "We take a look at the popular (and simple) chain-binomial model for simulating an epidemic"
-author:
-  - name: Alin Morariu
-    #orcid: 0000-0002-5300-3075
-    affiliation: Lancaster University
-    affiliation-url: https://www.lancaster.ac.uk/maths/
 date: 07-01-2024          # MM-DD-YYYY
 categories: [epidemics, simulation] # self-defined categories
 image: DSC_6355.jpg
